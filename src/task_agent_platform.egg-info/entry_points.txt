@@ -1,0 +1,2 @@
+[console_scripts]
+task-agent = task_agent.cli:app
